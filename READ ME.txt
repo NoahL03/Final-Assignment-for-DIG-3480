@@ -1,0 +1,3 @@
+I am the only person on my team. I of course did everything to the game. I modified the bullets to freeze the enemies, I also made a shield powerup that randomly spawns in with the health pack spawner.  The biggest challenge for me was setting up the new sprites on the character. I couldn't get them aligned for a while. I will probably keep messing around with this prototype later.
+
+YOUTUBE LINK: https://youtu.be/y2aI-5GGtoM
